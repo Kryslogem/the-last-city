@@ -1,5 +1,5 @@
 {
-  "name": "city",
+  "name": "the-last-city",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -17,5 +17,8 @@
   },
   "devDependencies": {
     "vite": "^8.4.1"
+  },
+  "engines": {
+    "node": ">=20.19"
   }
 }
